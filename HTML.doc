@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5 Meses de Puro Amor! - [Nome Dela]</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fce4ec; /* لون وردي فاتح (رومانسي) */
+            color: #333;
+            text-align: center;
+        }
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        header {
+            padding: 40px 0;
+            background-color: #e91e63; /* لون وردي غامق */
+            color: white;
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+        }
+        h1 { font-size: 2.5em; margin-bottom: 5px; }
+        h2 { font-size: 1.5em; margin-top: 0; color: #f8bbd0; }
+        section { padding: 30px 20px; border-top: 1px dashed #f06292; }
+        .list-item { margin-bottom: 10px; text-align: left; padding-left: 20%; }
+        .quote { font-style: italic; color: #888; margin: 15px 0; }
+        footer { padding: 20px; background-color: #e91e63; color: white; border-bottom-left-radius: 15px; border-bottom-right-radius: 15px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>5 Meses de Pura Sorte! 💖</h1>
+        <h2>Para a dona do meu sorriso, a razão de tudo.</h2>
+    </header>
+
+    <section id="introducao">
+        <p style="font-size: 1.1em;">
+            Meu amor, este é o nosso cantinho. Um lugar para celebrar a jornada mais linda que começamos juntos. 
+            Obrigado por cada risada, cada abraço e cada "eu te amo" destes 5 meses. 
+            <br><strong>Você é a minha melhor descoberta.</strong>
+        </p>
+        <p class="quote">
+            Desde o dia: **[Insira a Data do Início - Ex: 12/06/2025]**
+        </p>
+    </section>
+
+    <section id="top5">
+        <h2>✨ O Top 5 dos Nossos Meses</h2>
+        <div class="list-item">
+            <p><strong>1º Mês:</strong> Aquele frio na barriga... <span style="color: #e91e63;">(Talvez a data do primeiro encontro/beijo)</span></p>
+            <p><strong>2º Mês:</strong> A viagem surpresa para a praia/cidade. <span style="color: #e91e63;">(Use a memória real!)</span></p>
+            <p><strong>3º Mês:</strong> Quando percebi que amo seu jeito de <span style="font-weight: bold;">[uma característica única dela]</span>.</p>
+            <p><strong>4º Mês:</strong> A noite em que cozinhamos juntos e quase botamos fogo na cozinha.</p>
+            <p><strong>5º Mês (O Presente):</strong> Saber que ainda temos um infinito pela frente.</p>
+        </div>
+    </section>
+
+    <section id="te-amo">
+        <h2>❤️ Nossos "Eu Te Amo" em Frases</h2>
+        <p class="quote">
+            "Seu sorriso é a minha dose diária de felicidade."
+        </p>
+        <p class="quote">
+            "Eu amo a pessoa que sou quando estou com você."
+        </p>
+        <p>
+            **[Espaço para Inserir uma Foto Favorita Aqui - Use a tag &lt;img src="link_da_foto.jpg" alt="Nossa foto favorita"&gt;]**
+        </p>
+    </section>
+
+    <section id="razoes">
+        <h2>🌹 5 Razões Para Te Amar (e Contar)</h2>
+        <ul style="list-style-type: '★ '; text-align: left; padding-left: 30%;">
+            <li>Eu amo o seu <span style="font-weight: bold; color: #e91e63;">cheiro</span>.</li>
+            <li>Eu amo o seu <span style="font-weight: bold; color: #e91e63;">senso de humor único</span>.</li>
+            <li>Eu amo a forma como você <span style="font-weight: bold; color: #e91e63;">me acalma</span>.</li>
+            <li>Eu amo que você <span style="font-weight: bold; color: #e91e63;">sempre me apoia</span>.</li>
+            <li>Eu amo simplesmente <span style="font-weight: bold; color: #e91e63;">tudo em você</span>.</li>
+        </ul>
+    </section>
+
+    <footer>
+        <h3>A Minha Promessa</h3>
+        <p>
+            Para você, **[Nome Dela]**. Cinco meses são só o começo da nossa história. Meu desejo é que a gente continue escrevendo os próximos capítulos com a mesma alegria e paixão.
+        </p>
+        <p style="font-size: 1.2em; margin-top: 15px;">
+            **Te amo, hoje e sempre.**
+        </p>
+        <p>- Seu eterno namorado(a), **[Seu Nome]**</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
